@@ -1,0 +1,25 @@
+{
+  "$schema": "https://cashtokens.org/bcmr-v2.schema.json",
+  "version": {
+    "major": 0,
+    "minor": 1,
+    "patch": 0
+  },
+  "latestRevision": "2025-08-14T13:47:28.926Z",
+  "registryIdentity": {
+    "name": "Bitcoin Cash Metadata Registry"
+  },
+  "identities": {
+    "YOUR_TOKEN_ID_HERE": {
+      "token": {
+        "category": "YOUR_TOKEN_ID_HERE",
+        "symbol": "AWE",
+        "name": "Awesome Token",
+        "decimals": 2,
+        "description": "Social interaction reward",
+        "icon": "https://brown-magnetic-centipede-523.mypinata.cloud/ipfs/bafkreihepjo7y3prpz74ucwa2yqzse5ry4euoepspc3hxwy4wphuatjdha",
+        "web": "https://x.com/zh"
+      }
+    }
+  }
+}
